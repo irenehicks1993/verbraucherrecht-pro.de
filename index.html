@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kostenlose Verbraucherberatung - VerbraucherRecht Pro Deutschland</title>
+    <meta name="description" content="Professionelle Beratung zu Verbraucherrechten in Deutschland. Hilfe bei Online- und Offline-Käufen, Reklamationen und Rückgaben. Kostenlose Erstberatung anfordern.">
+    <meta name="keywords" content="Verbraucherrechte, Reklamation, Rückgabe, Online Shopping, Deutschland, Verbraucherschutz, Beratung">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://verbraucherrecht-pro.de/">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Kostenlose Verbraucherberatung",
+      "description": "Professionelle Beratung zu Verbraucherrechten in Deutschland",
+      "url": "https://verbraucherrecht-pro.de/",
+      "publisher": {
+        "@type": "Organization",
+        "name": "VerbraucherRecht Pro"
+      }
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1e40af 0%, #059669 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .catalog-cover {
+            max-width: 400px;
+            margin: 40px auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .catalog-cover img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .benefits {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+
+        .benefits h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #1e40af;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .benefit-item {
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .benefit-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefit-item h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #059669;
+        }
+
+        .benefit-item p {
+            color: #666;
+            font-size: 1rem;
+        }
+
+        .form-section {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .form-section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #1e40af;
+        }
+
+        .form-section .subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 50px;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #f8f9fa;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #1e40af;
+        }
+
+        .form-group label .required {
+            color: #dc2626;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+            background: white;
+        }
+
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #059669;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, #1e40af 0%, #059669 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(30, 64, 175, 0.4);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .success-message {
+            display: none;
+            background: #059669;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        footer {
+            background: #1e40af;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+            cursor: pointer;
+        }
+
+        .footer-links a:hover {
+            opacity: 0.7;
+        }
+
+        .footer-copy {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #1e40af;
+            color: white;
+            padding: 20px;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.15);
+            z-index: 1000;
+            display: none;
+        }
+
+        .cookie-banner.show {
+            display: block;
+        }
+
+        .cookie-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .cookie-text {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .cookie-text a {
+            color: #60a5fa;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .cookie-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .cookie-btn {
+            padding: 10px 24px;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+        }
+
+        .cookie-btn:hover {
+            opacity: 0.9;
+        }
+
+        .cookie-accept {
+            background: #059669;
+            color: white;
+        }
+
+        .cookie-decline {
+            background: #6b7280;
+            color: white;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1001;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            padding: 40px;
+            border-radius: 12px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .modal h2 {
+            color: #1e40af;
+            margin-bottom: 20px;
+        }
+
+        .modal p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: black;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .benefits h2,
+            .form-section h2 {
+                font-size: 2rem;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-container {
+                padding: 30px 20px;
+            }
+
+            .cookie-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .cookie-buttons {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .modal-content {
+                width: 95%;
+                margin: 10% auto;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Ihre Verbraucherrechte in Deutschland</h1>
+            <p>Kostenlose Beratung zu Reklamationen, Rückgaben und Verbraucherschutz bei Online- und Offline-Käufen</p>
+            <div class="catalog-cover">
+                <img src="https://images.pexels.com/photos/5668772/pexels-photo-5668772.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Verbraucherrechte Ratgeber Deutschland" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="container">
+            <h2>Ihre Vorteile bei VerbraucherRecht Pro</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">⚖️</div>
+                    <h3>Rechtliche Klarheit</h3>
+                    <p>Verstehen Sie Ihre Rechte als Verbraucher in Deutschland. Wir erklären Ihnen verständlich Ihre Ansprüche bei Mängeln, Rückgaben und Garantiefällen.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🛒</div>
+                    <h3>Online & Offline Käufe</h3>
+                    <p>Professionelle Unterstützung bei Problemen mit Einkäufen im Internet und im Geschäft. 14-Tage Widerrufsrecht, Gewährleistung und mehr.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">📞</div>
+                    <h3>Persönliche Beratung</h3>
+                    <p>Individuelle Lösungen für Ihren Fall. Unsere Experten helfen Ihnen dabei, Ihre Ansprüche erfolgreich durchzusetzen - schnell und unkompliziert.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <div class="container">
+            <h2>Kostenlose Erstberatung anfordern</h2>
+            <p class="subtitle">Schildern Sie uns Ihr Problem - wir melden uns innerhalb von 24 Stunden bei Ihnen</p>
+
+            <div class="form-container">
+                <form id="catalogForm">
+                    <div class="form-group">
+                        <label for="name">Vollständiger Name <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-Mail-Adresse <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefonnummer</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Art des Problems <span class="required">*</span></label>
+                        <select id="category" name="category" required>
+                            <option value="">Bitte wählen Sie aus</option>
+                            <option value="online-rueckgabe">Online-Kauf Rückgabe/Widerruf</option>
+                            <option value="mangel-gewaehrleistung">Mangel & Gewährleistung</option>
+                            <option value="garantie">Garantie-Ansprüche</option>
+                            <option value="lieferproblem">Lieferprobleme</option>
+                            <option value="abofalle">Abo-Fallen</option>
+                            <option value="sonstiges">Sonstiges Verbraucherproblem</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Beschreibung Ihres Falls</label>
+                        <textarea id="description" name="description" placeholder="Schildern Sie uns kurz Ihr Problem..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Kostenlose Beratung anfordern</button>
+                </form>
+
+                <div id="successMessage" class="success-message">
+                    Vielen Dank! Ihre Anfrage wurde erfolgreich übermittelt. Wir melden uns innerhalb von 24 Stunden bei Ihnen...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a onclick="openModal('privacy')">Datenschutzerklärung</a>
+                <a onclick="openModal('terms')">AGB</a>
+                <a onclick="openModal('refund')">Widerrufsbelehrung</a>
+                <a onclick="openModal('cookies')">Cookie-Richtlinie</a>
+            </div>
+            <p class="footer-copy">&copy; 2025 VerbraucherRecht Pro Deutschland. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <div id="cookieBanner" class="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                Wir verwenden Cookies, um Ihre Nutzererfahrung zu verbessern und den Website-Verkehr zu analysieren.
+                <a onclick="openModal('cookies')">Mehr erfahren</a>
+            </div>
+            <div class="cookie-buttons">
+                <button class="cookie-btn cookie-accept" id="acceptCookies">Akzeptieren</button>
+                <button class="cookie-btn cookie-decline" id="declineCookies">Ablehnen</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal für Richtlinien -->
+    <div id="policyModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script>
+        const cookieBanner = document.getElementById('cookieBanner');
+        const acceptBtn = document.getElementById('acceptCookies');
+        const declineBtn = document.getElementById('declineCookies');
+        const catalogForm = document.getElementById('catalogForm');
+        const successMessage = document.getElementById('successMessage');
+        const modal = document.getElementById('policyModal');
+
+        const policies = {
+            privacy: {
+                title: 'Datenschutzerklärung',
+                content: `
+                    <h2>Datenschutzerklärung</h2>
+                    <p><strong>1. Verantwortliche Stelle</strong></p>
+                    <p>VerbraucherRecht Pro Deutschland<br>
+                    Musterstraße 123<br>
+                    10115 Berlin, Deutschland<br>
+                    E-Mail: datenschutz@verbraucherrecht-pro.de</p>
+                    
+                    <p><strong>2. Erhebung und Speicherung personenbezogener Daten</strong></p>
+                    <p>Wir erheben und verwenden Ihre personenbezogenen Daten nur, soweit dies zur Erbringung unserer Beratungsleistungen erforderlich ist.</p>
+                    
+                    <p><strong>3. Verwendung Ihrer Daten</strong></p>
+                    <p>Ihre Daten verwenden wir ausschließlich zur:</p>
+                    <ul>
+                        <li>Bearbeitung Ihrer Beratungsanfrage</li>
+                        <li>Durchführung der Rechtsberatung</li>
+                        <li>Kommunikation über Ihren Fall</li>
+                    </ul>
+                    
+                    <p><strong>4. Ihre Rechte</strong></p>
+                    <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten.</p>
+                    
+                    <p><strong>5. Kontakt</strong></p>
+                    <p>Bei Fragen zum Datenschutz kontaktieren Sie uns unter: datenschutz@verbraucherrecht-pro.de</p>
+                `
+            },
+            terms: {
+                title: 'Allgemeine Geschäftsbedingungen',
+                content: `
+                    <h2>Allgemeine Geschäftsbedingungen</h2>
+                    <p><strong>1. Geltungsbereich</strong></p>
+                    <p>Diese AGB gelten für alle Beratungsleistungen von VerbraucherRecht Pro Deutschland.</p>
+                    
+                    <p><strong>2. Leistungen</strong></p>
+                    <p>Wir bieten Beratung zu Verbraucherrechten in Deutschland an, einschließlich:</p>
+                    <ul>
+                        <li>Beratung bei Kaufverträgen und Reklamationen</li>
+                        <li>Unterstützung bei Gewährleistungs- und Garantieansprüchen</li>
+                        <li>Hilfe bei Widerrufs- und Rückgabefällen</li>
+                        <li>Allgemeine verbraucherschutzrechtliche Beratung</li>
+                    </ul>
+                    
+                    <p><strong>3. Haftungsbeschränkung</strong></p>
+                    <p>Unsere Haftung beschränkt sich auf Vorsatz und grobe Fahrlässigkeit, soweit gesetzlich zulässig.</p>
+                    
+                    <p><strong>4. Anwendbares Recht</strong></p>
+                    <p>Es gilt deutsches Recht. Gerichtsstand ist Berlin, Deutschland.</p>
+                    
+                    <p><strong>5. Salvatorische Klausel</strong></p>
+                    <p>Sollten einzelne Bestimmungen unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.</p>
+                `
+            },
+            refund: {
+                title: 'Widerrufsbelehrung',
+                content: `
+                    <h2>Widerrufsbelehrung</h2>
+                    <p><strong>Widerrufsrecht</strong></p>
+                    <p>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.</p>
+                    
+                    <p>Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsschlusses.</p>
+                    
+                    <p><strong>Ausübung des Widerrufsrechts</strong></p>
+                    <p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns mittels einer eindeutigen Erklärung über Ihren Entschluss informieren:</p>
+                    
+                    <p>VerbraucherRecht Pro Deutschland<br>
+                    Musterstraße 123<br>
+                    10115 Berlin, Deutschland<br>
+                    E-Mail: widerruf@verbraucherrecht-pro.de<br>
+                    Telefon: +49 30 12345678</p>
+                    
+                    <p><strong>Folgen des Widerrufs</strong></p>
+                    <p>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen zurückzuzahlen.</p>
+                    
+                    <p><strong>Besondere Hinweise</strong></p>
+                    <p>Das Widerrufsrecht erlischt vorzeitig bei Verträgen über die Erbringung von Dienstleistungen, wenn wir die Dienstleistung vollständig erbracht haben und mit der Ausführung erst begonnen haben, nachdem Sie dazu Ihre ausdrückliche Zustimmung gegeben haben.</p>
+                `
+            },
+            cookies: {
+                title: 'Cookie-Richtlinie',
+                content: `
+                    <h2>Cookie-Richtlinie</h2>
+                    <p><strong>Was sind Cookies?</strong></p>
+                    <p>Cookies sind kleine Textdateien, die auf Ihrem Computer gespeichert werden, wenn Sie unsere Website besuchen.</p>
+                    
+                    <p><strong>Welche Cookies verwenden wir?</strong></p>
+                    <p><strong>Technisch notwendige Cookies:</strong></p>
+                    <ul>
+                        <li>Session-Cookies zur Funktionalität der Website</li>
+                        <li>Cookies zur Speicherung Ihrer Cookie-Einstellungen</li>
+                    </ul>
+                    
+                    <p><strong>Analyse-Cookies (optional):</strong></p>
+                    <ul>
+                        <li>Google Analytics zur Verbesserung unserer Website</li>
+                        <li>Statistische Auswertung des Nutzerverhaltens</li>
+                    </ul>
+                    
+                    <p><strong>Ihre Einstellungen verwalten</strong></p>
+                    <p>Sie können Ihre Cookie-Einstellungen jederzeit über Ihren Browser verwalten oder ändern.</p>
+                    
+                    <p><strong>Kontakt</strong></p>
+                    <p>Bei Fragen zu unserer Cookie-Richtlinie kontaktieren Sie uns unter: info@verbraucherrecht-pro.de</p>
+                `
+            }
+        };
+
+        function openModal(policyType) {
+            const policy = policies[policyType];
+            if (policy) {
+                document.getElementById('modalContent').innerHTML = policy.content;
+                modal.style.display = 'block';
+            }
+        }
+
+        function closeModal() {
+            modal.style.display = 'none';
+        }
+
+        // Close modal when clicking outside of it
+        window.onclick = function(event) {
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+
+        function checkCookieConsent() {
+            const consent = localStorage.getItem('cookieConsent');
+            if (!consent) {
+                cookieBanner.classList.add('show');
+            }
+        }
+
+        acceptBtn.addEventListener('click', function() {
+            localStorage.setItem('cookieConsent', 'accepted');
+            cookieBanner.classList.remove('show');
+        });
+
+        declineBtn.addEventListener('click', function() {
+            localStorage.setItem('cookieConsent', 'declined');
+            cookieBanner.classList.remove('show');
+        });
+
+        catalogForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                category: document.getElementById('category').value,
+                description: document.getElementById('description').value
+            };
+
+            console.log('Beratungsanfrage eingereicht:', formData);
+
+            successMessage.classList.add('show');
+            catalogForm.style.display = 'none';
+
+            setTimeout(function() {
+                window.location.href = '/danke.html';
+            }, 3000);
+        });
+
+        checkCookieConsent();
+    </script>
+
+</body>
+</html>
